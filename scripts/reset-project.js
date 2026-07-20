@@ -40,6 +40,13 @@ export default function RootLayout() {
 }
 `;
 
+const player = useVideoPlayer(
+  'http://localhost:8083//movie.mp4',
+  player => {
+    player.play();
+  }
+);
+
 const rl = readline.createInterface({
   input: process.stdin,
   output: process.stdout,
